@@ -28,3 +28,9 @@ vignettes/*.pdf
 .Renviron
 PM25.Rproj
 UI_air/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.env
